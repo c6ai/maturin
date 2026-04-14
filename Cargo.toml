@@ -53,7 +53,7 @@ regex = "1.7.0"
 serde = { version = "1.0.197", features = ["derive"] }
 serde_json = "1.0.114"
 sha2 = "0.10.3"
-tar = "0.4.38"
+tar = "0.4.45"
 tempfile = "3.2.0"
 toml = "0.8.10"
 toml_edit = "0.22.6"
@@ -83,7 +83,7 @@ path-slash = "0.2.1"
 pep440_rs = { version = "0.5.0", features = ["serde", "tracing"] }
 pep508_rs = { version = "0.4.2", features = ["serde", "tracing"] }
 same-file = "1.0.6"
-time = "0.3.17"
+time = "0.3.47"
 url = "2.5.0"
 unicode-xid = { version = "0.2.4", optional = true }
 
@@ -102,7 +102,7 @@ cargo-xwin = { version = "0.16.5", default-features = false, optional = true }
 
 # log
 tracing = "0.1.36"
-tracing-subscriber = { version = "0.3.15", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 
 # project scaffolding, maturin new/init/generate-ci
 dialoguer = { version = "0.11.0", default-features = false, optional = true }
@@ -139,7 +139,7 @@ rstest = "0.21.0"
 indoc = "2.0.3"
 pretty_assertions = "1.3.0"
 rustversion = "1.0.9"
-time = { version = "0.3.34", features = ["macros"] }
+time = { version = "0.3.47", features = ["macros"] }
 trycmd = "0.15.0"
 which = "6.0.0"
 
